@@ -1,0 +1,126 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3
+					],
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.26"
+					},
+					"projectIndex" : 0,
+					"source" : "."
+				},
+				{
+					"build" : "01",
+					"jsonFile" : "directory-01-Debug-b8c12cf7c5f376019608.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.26"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "01",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"build" : "02",
+					"jsonFile" : "directory-02-Debug-f284b716c77918628294.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.26"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "02",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "03",
+					"jsonFile" : "directory-03-Debug-fd1414feba3f6c25fd33.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.26"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "03",
+					"targetIndexes" : 
+					[
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					],
+					"name" : "AdventOfCode_2026",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "01::@b6636575af0a6514c0ef",
+					"jsonFile" : "target-01-Debug-fee11042d10a51b1fe32.json",
+					"name" : "01",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "02::@aed00f32306a486cd96b",
+					"jsonFile" : "target-02-Debug-fd4cb4cd45f617d6be33.json",
+					"name" : "02",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "03::@18fdd8e98e1eaab5e303",
+					"jsonFile" : "target-03-Debug-e92389fd45fa93436aed.json",
+					"name" : "03",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/AdventOfCode/2026/build",
+		"source" : "D:/AdventOfCode/2026"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

@@ -1,0 +1,20 @@
+[
+{
+  "directory": "D:/AdventOfCode/2026/build/01",
+  "command": "C:/msys64/ucrt64/bin/g++.exe   -g -std=gnu++20 -o CMakeFiles/01.dir/src/main.cpp.obj -c D:/AdventOfCode/2026/01/src/main.cpp",
+  "file": "D:/AdventOfCode/2026/01/src/main.cpp",
+  "output": "01/CMakeFiles/01.dir/src/main.cpp.obj"
+},
+{
+  "directory": "D:/AdventOfCode/2026/build/02",
+  "command": "C:/msys64/ucrt64/bin/g++.exe   -g -std=gnu++20 -o CMakeFiles/02.dir/src/main.cpp.obj -c D:/AdventOfCode/2026/02/src/main.cpp",
+  "file": "D:/AdventOfCode/2026/02/src/main.cpp",
+  "output": "02/CMakeFiles/02.dir/src/main.cpp.obj"
+},
+{
+  "directory": "D:/AdventOfCode/2026/build/03",
+  "command": "C:/msys64/ucrt64/bin/g++.exe   -g -std=gnu++20 -o CMakeFiles/03.dir/src/main.cpp.obj -c D:/AdventOfCode/2026/03/src/main.cpp",
+  "file": "D:/AdventOfCode/2026/03/src/main.cpp",
+  "output": "03/CMakeFiles/03.dir/src/main.cpp.obj"
+}
+]
